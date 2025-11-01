@@ -1,0 +1,20 @@
+{
+  "name": "@stirlingshire/shared",
+  "version": "1.0.0",
+  "description": "Shared TypeScript interfaces and types for Stirlingshire platform",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "keywords": [
+    "stirlingshire",
+    "types",
+    "shared"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
